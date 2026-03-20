@@ -41,3 +41,9 @@ void __fastcall TForm1::Edit1Change(TObject *Sender)
 }
 //---------------------------------------------------------------------------
 
+void __fastcall TForm1::Button3Click(TObject *Sender)
+{
+    Application->Terminate();
+}
+//---------------------------------------------------------------------------
+

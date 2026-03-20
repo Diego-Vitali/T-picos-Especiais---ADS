@@ -138,7 +138,7 @@ object Form1: TForm1
     Top = 296
     Width = 75
     Height = 25
-    Caption = 'Sair'
+    Caption = '&Sair'
     Font.Charset = DEFAULT_CHARSET
     Font.Color = clWhite
     Font.Height = 24
@@ -146,5 +146,6 @@ object Form1: TForm1
     Font.Style = []
     ParentFont = False
     TabOrder = 4
+    OnClick = Button3Click
   end
 end

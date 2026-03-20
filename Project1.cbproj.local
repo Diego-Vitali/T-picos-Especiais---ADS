@@ -1,0 +1,12 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<BorlandProject>
+  <Transactions>
+    <Transaction>2026/03/20 19:36:51.584,=C:\Users\didiv\OneDrive\Documentos\Embarcadero\Studio\Projects\Project1PCH1.h</Transaction>
+    <Transaction>2026/03/20 19:36:51.652,=C:\Users\didiv\OneDrive\Documentos\Embarcadero\Studio\Projects\Unit1.cpp</Transaction>
+    <Transaction>2026/03/20 20:26:02.081,C:\Users\didiv\OneDrive\Documentos\IFSP ADS\C++\Calculator.h=C:\Users\didiv\OneDrive\Documentos\Embarcadero\Studio\Projects\Unit1.h</Transaction>
+    <Transaction>2026/03/20 20:26:02.081,C:\Users\didiv\OneDrive\Documentos\IFSP ADS\C++\Calculator.cpp=C:\Users\didiv\OneDrive\Documentos\Embarcadero\Studio\Projects\Unit1.cpp</Transaction>
+    <Transaction>2026/03/20 20:26:02.081,C:\Users\didiv\OneDrive\Documentos\IFSP ADS\C++\Calculator.dfm=C:\Users\didiv\OneDrive\Documentos\Embarcadero\Studio\Projects\Unit1.dfm</Transaction>
+    <Transaction>2026/03/20 20:32:38.163,C:\Users\didiv\OneDrive\Documentos\IFSP ADS\C++\Project1PCH1.h=C:\Users\didiv\OneDrive\Documentos\Embarcadero\Studio\Projects\Project1PCH1.h</Transaction>
+    <Transaction>2026/03/20 20:32:38.194,C:\Users\didiv\OneDrive\Documentos\IFSP ADS\C++\Project1.cbproj=C:\Users\didiv\OneDrive\Documentos\Embarcadero\Studio\Projects\Project1.cbproj</Transaction>
+  </Transactions>
+</BorlandProject>
